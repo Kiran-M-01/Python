@@ -1,13 +1,14 @@
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
         res = defaultdict(list)
-        
+
         for s in strs:
-            count = [0] * 26
+            grp = [0] * 26
 
-            for c in s:
-                count[ord(c) - ord("a")] += 1
+            for i in s:
+                grp[ord('a')-ord(i)] += 1
 
-            res[tuple(count)].append(s)          #OR  key = tuple(count)  -> res[key].append(s)
-            
+            res[tuple(grp)].append(s)
+
         return list(res.values())
+            
