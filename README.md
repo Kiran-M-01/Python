@@ -38,6 +38,7 @@
 | [0049-group-anagrams](https://github.com/Kiran-M-01/Python/tree/main/0049-group-anagrams/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Kiran-M-01/Python/tree/main/0076-minimum-window-substring/) | Hard |
 | [0125-valid-palindrome](https://github.com/Kiran-M-01/Python/tree/main/0125-valid-palindrome/) | Easy |
+| [0242-valid-anagram](https://github.com/Kiran-M-01/Python/tree/main/0242-valid-anagram/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Kiran-M-01/Python/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/Kiran-M-01/Python/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Kiran-M-01/Python/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -71,6 +72,7 @@
 | [0076-minimum-window-substring](https://github.com/Kiran-M-01/Python/tree/main/0076-minimum-window-substring/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/Kiran-M-01/Python/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0217-contains-duplicate](https://github.com/Kiran-M-01/Python/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/Kiran-M-01/Python/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/Kiran-M-01/Python/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Kiran-M-01/Python/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 ## Sorting
@@ -78,6 +80,7 @@
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/Kiran-M-01/Python/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/Kiran-M-01/Python/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/Kiran-M-01/Python/tree/main/0242-valid-anagram/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/Kiran-M-01/Python/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/Kiran-M-01/Python/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Prefix Sum
